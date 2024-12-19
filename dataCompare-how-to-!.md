@@ -5,7 +5,8 @@
 [![](https://cranlogs.r-pkg.org/badges/grand-total/dataCompare)](https://CRAN.R-project.org/package=dataCompare)
 [![Lifecycle: stable](https://img.shields.io/badge/lifecycle-stable-brightgreen.svg)](https://lifecycle.r-lib.org/articles/stages.html#stable)
 
-<img width="860" alt="dfComparator_vignette" src="https://github.com/user-attachments/assets/72739c56-ff3f-4de6-9d5e-f55f16d60ed4" />
+<img width="360" alt="dfComparatorhex" src="https://github.com/user-attachments/assets/7eb57c31-d9ea-4477-8976-0bc453e7b9e6" />
+
 
 # Overview
 
