@@ -1,3 +1,1 @@
-(c) dataforknow, 2024
-
-![high logo blue  petit](https://github.com/user-attachments/assets/421fad39-cad7-46ca-9f23-e14e27eecb84)
+(c) dataforknow, 2024 ![high logo blue  petit](https://github.com/user-attachments/assets/392025ed-08be-49ee-90fc-df02c0934e68)
